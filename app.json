@@ -1,7 +1,7 @@
 {
   "expo": {
-    "name": "nikahhub-mobile",
-    "slug": "nikahhub-mobile",
+    "name": "NikahHub",
+    "slug": "nikahhubmobile",
     "version": "1.0.0",
     "orientation": "portrait",
     "icon": "./assets/icon.png",
